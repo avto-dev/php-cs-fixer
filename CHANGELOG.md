@@ -11,6 +11,7 @@ The format is based on [Keep a Changelog][keepachangelog] and this project adher
 - Use `PHP7x1Migration` rule instead of deprecated `PHP71Migration`
 - Use `modifier_keywords` rule instead of deprecated `visibility_required`
 - Minimal version of the package `friendsofphp/php-cs-fixer` now is `v3.90`
+- Minimal version of php now is `8.1`
 
 ### Removed
 
